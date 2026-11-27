@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shorts Blocker</string>
+    <string name="status_active">Servis Aktif - Shorts Engelleniyor ✓</string>
+    <string name="status_inactive">Servis aktif değil. Lütfen erişilebilirlik servisini etkinleştirin.</string>
+    <string name="enable_service">Servisi Etkinleştir</string>
+    <string name="accessibility_service_description">YouTube Shorts içeriklerini otomatik olarak algılar ve engeller.</string>
+</resources>

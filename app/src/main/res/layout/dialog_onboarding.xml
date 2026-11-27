@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="20dp" android:background="@drawable/bg_dialog_rounded" android:orientation="vertical" android:padding="24dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Kurulum rehberi" android:textColor="@color/text_light" android:textSize="22sp" android:textStyle="bold" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Shorts Blocker, yalnızca YouTube'da Shorts ekranı açıldığında geri dönebilmek için Erişilebilirlik Servisi iznini kullanır." android:textColor="@color/text_muted" android:textSize="14sp" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <LinearLayout android:id="@+id/restrictedSettingsSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="1. Kısıtlı ayarlara izin verin (gerekirse)" android:textColor="@color/text_light" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Android 13 ve üzerindeki bazı cihazlarda, uygulama ayrıntılarında sağ üstteki menüden ‘Kısıtlı ayarlara izin ver’ seçeneğini açmanız gerekebilir. Bu menü her cihazda görünmeyebilir." android:textColor="@color/text_muted" android:textSize="14sp" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnOpenAppSettings" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Uygulama ayrıntılarını aç" />
+            </LinearLayout>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="2. Erişilebilirlik servisini etkinleştirin" android:textColor="@color/text_light" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Açılan Ayarlar ekranında Shorts Blocker'ı bulup izin verin. İşlemden sonra bu ekrana geri dönün." android:textColor="@color/text_muted" android:textSize="14sp" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnOpenAccessibility" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Erişilebilirlik ayarlarını aç" app:cornerRadius="12dp" />
+            <TextView android:id="@+id/guideServiceStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:textColor="@color/accent_teal" android:textSize="14sp" />
+        </LinearLayout>
+    </ScrollView>
+    <com.google.android.material.button.MaterialButton android:id="@+id/btnGotIt" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="20dp" android:text="Daha sonra" app:cornerRadius="14dp" />
+</LinearLayout>

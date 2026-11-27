@@ -1,0 +1,50 @@
+# Gradle and Android Studio
+.gradle/
+build/
+**/build/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Local machine configuration
+local.properties
+.env
+.env.*
+!.env.example
+
+# Local agent/editor configuration and generated design notes
+/.agent/
+/.cursorrules
+/design_system.md
+/design_system_output.txt
+
+# Signing material and release artifacts
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+/key
+/app/release/
+*.apk
+*.aab
+
+# Native build and captures
+.externalNativeBuild/
+.cxx/
+/captures/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# local assistant files
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+.claude/
+.cursor/
+.codex/
+.impeccable/
+.taste-skill/
